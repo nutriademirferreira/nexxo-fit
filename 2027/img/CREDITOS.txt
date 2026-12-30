@@ -1,0 +1,15 @@
+Imagens do Meu 2027 (nexxo.fit/2027)
+
+Corpo (body-*.webp)
+  Renderizado a partir do modelo anatômico BodyParts3D.
+  BodyParts3D, © The Database Center for Life Science,
+  licenciado sob CC Atribuição-CompartilhaIgual 2.1 Japão.
+  https://creativecommons.org/licenses/by-sa/2.1/jp/
+  As imagens derivadas do modelo seguem a mesma licença.
+
+Lua (moon.webp)
+  Renderizada com a textura lunar distribuída com o projeto three.js
+  (examples/textures/planets), baseada em imagens da NASA.
+
+Copo (glass-*.webp) e cenário (bg.jpg)
+  Renderizações 3D próprias, sem material de terceiros.
